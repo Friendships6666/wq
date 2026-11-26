@@ -1,0 +1,18 @@
+[package]
+name = "wq"
+version = "0.1.0"
+edition = "2024"
+description = "A clean, modern TUI plain-text editor built for Ghostty & Kitty protocols on Linux"
+
+[dependencies]
+arboard = "3.7"
+base64 = "0.23"
+crossterm = "0.29"
+dirs = "7.0"
+image = "0.25"
+libc = "0.2"
+ratatui = "0.30"
+ropey = "1.6"
+serde = { version = "1.0", features = ["derive"] }
+toml = "1.2"
+unicode-width = "0.2"

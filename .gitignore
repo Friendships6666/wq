@@ -1,0 +1,15 @@
+/target/
+**/*.rs.bk
+*.md
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.token
+*secret*
+config.toml
+.DS_Store
+*.swp
+*.bak
+*~
